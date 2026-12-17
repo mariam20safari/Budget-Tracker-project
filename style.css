@@ -1,0 +1,118 @@
+/* Basic page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #263238;
+}
+
+/* Element selector */
+h1 {
+    margin-bottom: 8px;
+    font-size: 2rem;
+}
+
+h2 {
+    margin-top: 0;
+    color: #234b70;
+}
+
+/* Class selector: page heading */
+.page-header {
+    max-width: 760px;
+    margin: 0 auto 24px;
+    padding: 28px;
+    text-align: center;
+    color: white;
+    background-color: #234b70;
+    border-radius: 10px;
+}
+
+.page-header p {
+    margin-bottom: 0;
+}
+
+/* ID selector: main content sections */
+#add-expense,
+#your-expenses {
+    max-width: 760px;
+    margin: 0 auto 20px;
+    padding: 24px;
+    border-radius: 10px;
+}
+
+/* Class selector: add expense section */
+.expense-form-section {
+    background-color: #e5f1fb;
+    border: 1px solid #c5dced;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #aab7c4;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: white;
+}
+
+button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    background-color: #26734d;
+    font-size: 1rem;
+}
+
+/* Class selector: expenses placeholder section */
+.expenses-list-section {
+    background-color: #ffffff;
+    border: 1px solid #d9e0e6;
+}
+
+.empty-message {
+    padding: 18px;
+    text-align: center;
+    color: #667788;
+    background-color: #f7f9fb;
+    border: 1px dashed #b8c4cf;
+    border-radius: 6px;
+}
+
+.page-footer {
+    max-width: 760px;
+    margin: 28px auto 0;
+    text-align: center;
+    color: #667788;
+    font-size: 0.9rem;
+}
+
+/* Small-screen layout */
+@media (max-width: 600px) {
+    body {
+        padding: 14px;
+    }
+
+    .page-header,
+    #add-expense,
+    #your-expenses {
+        padding: 18px;
+    }
+}
